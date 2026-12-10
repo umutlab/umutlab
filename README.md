@@ -1,36 +1,38 @@
-<div align="center">
+<img src="assets/masaustu.svg" alt="Bir Windows masaüstü: UMToptimizer geçici dosyaları temizliyor, Ses Değiştirici Kız Sesi modunda canlı çalışıyor, Tören Yönetim projeksiyonda 10 Kasım slaytını gösteriyor. Solda: Umut, Windows için küçük, ücretsiz ve açık kaynak araçlar yapıyorum." width="100%">
 
-<img src="assets/hero.svg" alt="Umut — umutlab. Windows için açık kaynak ve ücretsiz araç geliştiricisi." width="100%">
+## Programlarım
 
-</div>
+Hepsi ücretsiz ve açık kaynak.
 
-<img src="assets/s1-projeler.svg" alt="01 projeler" width="100%">
+<table>
+<tr>
+<td align="center" width="64"><img src="assets/umtoptimizer.svg" width="44" alt=""></td>
+<td><b><a href="https://github.com/umutlab/umtoptimizer">UMToptimizer</a></b><br>Windows'u ve Android telefonları hızlandırır. Her değişiklikten önce yedek alır, tek tıkla geri döner.</td>
+<td><a href="https://github.com/umutlab/umtoptimizer/releases/latest">İndir</a></td>
+</tr>
+<tr>
+<td align="center"><img src="assets/ses-degistirici.svg" width="44" alt=""></td>
+<td><b><a href="https://github.com/umutlab/ses-degistirici">Ses Değiştirici</a></b><br>Discord'da, oyunda ve kayıtta sesini anında kalınlaştırır, inceltir ya da kız sesine çevirir.</td>
+<td><a href="https://github.com/umutlab/ses-degistirici/releases/latest">İndir</a></td>
+</tr>
+<tr>
+<td align="center"><img src="assets/toren-yonetim.svg" width="44" alt=""></td>
+<td><b><a href="https://github.com/umutlab/toren-yonetim">Tören Yönetim</a></b><br>Okul törenini tek laptoptan yönetir: projeksiyon, ses ve telefondan kumanda. İnternet gerekmez.</td>
+<td><a href="https://github.com/umutlab/toren-yonetim">Kaynak kod</a></td>
+</tr>
+</table>
 
-<a href="https://github.com/umutlab/umtoptimizer"><img src="assets/p-umtoptimizer.svg" alt="UMToptimizer — Windows ve Android (ADB) için optimizasyon kontrol merkezi" width="100%"></a>
-<a href="https://github.com/umutlab/ses-degistirici"><img src="assets/p-ses-degistirici.svg" alt="Ses Değiştirici — Discord, oyun ve kayıt için gerçek zamanlı ses değiştirici" width="100%"></a>
-<a href="https://github.com/umutlab/toren-yonetim"><img src="assets/p-toren-yonetim.svg" alt="Tören Yönetim — okullar için internetsiz tören yönetimi" width="100%"></a>
+## Hakkımda
 
-<img src="assets/s2-hakkimda.svg" alt="02 hakkımda" width="100%">
+Programlarımı indirip hemen kullanılabilecek şekilde yapıyorum: hesap açmak, internete bağlanmak ya da
+ayarlarla uğraşmak gerekmesin. Her biri tek bir işi iyi yapan küçük araçlar.
 
-<img src="assets/about.svg" alt="Bilgisayarı herkes için daha kullanışlı hale getiren araçlar." width="100%">
+Çoğunlukla C# ve .NET, Python ve TypeScript ile yazıyorum. Ses işleme, Windows sistem ayarları ve yerel ağda
+çalışan web arayüzleri en çok uğraştığım konular.
 
-**TR** — Windows için **ücretsiz ve açık kaynak** programlar geliştiriyorum. Amacım kurulumu kolay, internete
-bağımlı olmayan ve işini sessizce yapan araçlar: sistemi hızlandıran bir optimizasyon merkezi, Discord ve
-oyunlar için gerçek zamanlı ses değiştirici, okullar için internetsiz tören yönetimi.
+*I build small, free and open-source Windows tools: a system optimizer, a real-time voice changer and an
+offline ceremony manager for schools.*
 
-**EN** — I build **free, open-source Windows tools**: a system optimizer for Windows and Android, a real-time
-voice changer for Discord and games, and an offline ceremony manager for schools.
+## Bağlantılar
 
-<img src="assets/s3-teknoloji.svg" alt="03 teknoloji" width="100%">
-
-<img src="assets/stack.svg" alt="C#, .NET, WPF, Python, PySide6, numpy, ONNX Runtime, DirectML, TypeScript, React, Node.js, Fastify, Vite, Tailwind, ffmpeg, ADB, GitHub Actions" width="100%">
-
-<img src="assets/s4-baglanti.svg" alt="04 bağlantılar" width="100%">
-
-<div align="center">
-<a href="https://umtoptimizer.vercel.app/"><img src="assets/l-web.svg" alt="Web sitesi" width="31%"></a>
-<a href="https://github.com/umutlab?tab=repositories"><img src="assets/l-github.svg" alt="GitHub depoları" width="31%"></a>
-<a href="https://github.com/umutlab/umtoptimizer/releases/latest"><img src="assets/l-indir.svg" alt="En son sürümü indir" width="31%"></a>
-</div>
-
-<img src="assets/footer.svg" alt="Bir sonraki araç yolda." width="100%">
+[Web sitesi](https://umtoptimizer.vercel.app/) &nbsp;&nbsp; [Tüm depolar](https://github.com/umutlab?tab=repositories)
