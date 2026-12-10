@@ -1,8 +1,26 @@
-<img src="assets/masaustu.svg" alt="Bir Windows masaüstü: UMToptimizer geçici dosyaları temizliyor, Ses Değiştirici Kız Sesi modunda canlı çalışıyor, Tören Yönetim projeksiyonda 10 Kasım slaytını gösteriyor. Solda: Umut, Windows için küçük, ücretsiz ve açık kaynak araçlar yapıyorum." width="100%">
+<img src="assets/masaustu.svg" alt="Bir Windows masaüstü: tarayıcıda leronsha.web.app açık; önünde UMToptimizer geçici dosyaları temizliyor, Ses Değiştirici Kız Sesi modunda çalışıyor, Tören Yönetim 10 Kasım slaytını gösteriyor. Solda: Umut, Leronsha Yazılım'ın kurucusu." width="100%">
 
-## Programlarım
+## Leronsha Yazılım
 
-Hepsi ücretsiz ve açık kaynak.
+İşletmelere hızlı açılan, Google'da bulunan ve tekrar eden işleri kendi yapan web siteleri kuruyorum:
+kurumsal site, e-ticaret, online randevu, WhatsApp ve e-Fatura bağlantılı iş otomasyonu.
+
+**[leronsha.web.app](https://leronsha.web.app/)** adresinden teklif alabilirsin.
+
+<table>
+<tr>
+<td width="50%"><a href="https://ankaboyasizgocukduzeltme.com/"><img src="assets/is-anka.jpg" alt="Anka Boyasız Göçük Düzeltme sitesinin ana sayfası"></a></td>
+<td width="50%"><a href="https://umtoptimizer.vercel.app/"><img src="assets/is-umtoptimizer.jpg" alt="UMToptimizer tanıtım sitesinin giriş ekranı"></a></td>
+</tr>
+<tr>
+<td><b>Anka Boyasız Göçük Düzeltme</b><br>Ankara'daki bir atölye için kurumsal site. Müşteri hasarını WhatsApp'tan tek dokunuşla gönderiyor.</td>
+<td><b>UMToptimizer tanıtım sitesi</b><br>Açık kaynak uygulamamın sitesi. Neyi değiştirdiğini riskleriyle birlikte anlatıyor.</td>
+</tr>
+</table>
+
+## Açık kaynak programlarım
+
+Hepsi ücretsiz.
 
 <table>
 <tr>
@@ -24,15 +42,12 @@ Hepsi ücretsiz ve açık kaynak.
 
 ## Hakkımda
 
-Programlarımı indirip hemen kullanılabilecek şekilde yapıyorum: hesap açmak, internete bağlanmak ya da
-ayarlarla uğraşmak gerekmesin. Her biri tek bir işi iyi yapan küçük araçlar.
+Ankara'dayım. Müşteriler için web siteleri ve otomasyonlar kuruyorum; boş zamanımda da herkesin indirip
+hemen kullanabileceği küçük Windows araçları yazıyorum. Çoğunlukla TypeScript, C# ve .NET, Python ile çalışıyorum.
 
-Çoğunlukla C# ve .NET, Python ve TypeScript ile yazıyorum. Ses işleme, Windows sistem ayarları ve yerel ağda
-çalışan web arayüzleri en çok uğraştığım konular.
-
-*I build small, free and open-source Windows tools: a system optimizer, a real-time voice changer and an
-offline ceremony manager for schools.*
+*I run Leronsha, a small studio building websites and business automation in Ankara, and I make free,
+open-source Windows tools.*
 
 ## Bağlantılar
 
-[Web sitesi](https://umtoptimizer.vercel.app/) &nbsp;&nbsp; [Tüm depolar](https://github.com/umutlab?tab=repositories)
+[Leronsha](https://leronsha.web.app/) &nbsp;&nbsp; [UMToptimizer sitesi](https://umtoptimizer.vercel.app/) &nbsp;&nbsp; [Tüm depolar](https://github.com/umutlab?tab=repositories)
