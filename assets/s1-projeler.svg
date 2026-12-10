@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="64" viewBox="0 0 880 64">
+<style>
+.tw{animation:tw 4s ease-in-out infinite}
+@keyframes tw{0%,100%{opacity:.15}50%{opacity:.9}}
+
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<defs><linearGradient id="ln" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset=".6" stop-color="#a78bfa" stop-opacity=".5"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></linearGradient>
+<filter id="gl"><feGaussianBlur stdDeviation="2.5"/></filter></defs>
+<text x="2" y="38" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#22d3ee">01</text>
+<text x="34" y="40" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-style="italic" fill="#eef2ff">projeler<tspan dx="12" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10" font-style="normal" letter-spacing="3" fill="#8b97b5">PROJECTS</tspan></text>
+<rect x="0" y="54" width="880" height="1.2" fill="url(#ln)"/>
+<g><circle cx="120" cy="54.6" r="6" fill="#22d3ee" filter="url(#gl)" opacity=".8"/><circle cx="120" cy="54.6" r="2.2" fill="#fff"/></g>
+</svg>

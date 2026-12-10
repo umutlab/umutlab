@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="290" viewBox="0 0 880 290">
+<style>
+.tw{animation:tw 4s ease-in-out infinite}
+@keyframes tw{0%,100%{opacity:.15}50%{opacity:.9}}
+.fl{animation:fl 4s ease-in-out infinite}
+@keyframes fl{0%,100%{transform:translateY(-3px)}50%{transform:translateY(3px)}}
+.spin{transform-origin:690px 148px;animation:spin 30s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<defs>
+<clipPath id="ca"><rect width="880" height="290" rx="18"/></clipPath>
+<radialGradient id="g1a" cx="12%" cy="10%" r="60%"><stop offset="0" stop-color="#22d3ee" stop-opacity=".22"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+<radialGradient id="g2a" cx="88%" cy="85%" r="55%"><stop offset="0" stop-color="#a78bfa" stop-opacity=".25"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></radialGradient>
+<linearGradient id="edgea" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee" stop-opacity="0"/><stop offset=".5" stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></linearGradient>
+<linearGradient id="hl" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+</defs>
+<g clip-path="url(#ca)">
+<rect width="880" height="290" fill="#0c1324"/>
+<rect width="880" height="290" fill="url(#g1a)"/>
+<rect width="880" height="290" fill="url(#g2a)"/>
+<circle class="" cx="166" cy="253" r="1.1" fill="#eef2ff" style="animation-duration:4.7s;animation-delay:-4.0s"/>
+<circle class="" cx="80" cy="243" r="0.7" fill="#a78bfa" style="animation-duration:5.5s;animation-delay:-2.3s"/>
+<circle class="" cx="301" cy="160" r="1.1" fill="#22d3ee" style="animation-duration:2.7s;animation-delay:-3.5s"/>
+<circle class="" cx="819" cy="274" r="1.1" fill="#eef2ff" style="animation-duration:3.1s;animation-delay:-4.7s"/>
+<circle class="" cx="551" cy="154" r="0.9" fill="#a78bfa" style="animation-duration:4.1s;animation-delay:-3.4s"/>
+<circle class="" cx="242" cy="228" r="1.1" fill="#eef2ff" style="animation-duration:2.6s;animation-delay:-3.7s"/>
+<circle class="" cx="484" cy="60" r="1.4" fill="#22d3ee" style="animation-duration:5.8s;animation-delay:-0.5s"/>
+<circle class="" cx="716" cy="126" r="1.4" fill="#eef2ff" style="animation-duration:5.9s;animation-delay:-1.5s"/>
+<circle class="" cx="194" cy="71" r="0.9" fill="#22d3ee" style="animation-duration:3.9s;animation-delay:-1.7s"/>
+<circle class="" cx="55" cy="44" r="0.7" fill="#a78bfa" style="animation-duration:4.0s;animation-delay:-0.3s"/>
+<circle class="" cx="583" cy="112" r="1.1" fill="#22d3ee" style="animation-duration:4.9s;animation-delay:-0.2s"/>
+<circle class="" cx="168" cy="82" r="0.7" fill="#a78bfa" style="animation-duration:3.8s;animation-delay:-1.6s"/>
+<circle class="" cx="859" cy="97" r="0.7" fill="#a78bfa" style="animation-duration:3.3s;animation-delay:-0.9s"/>
+<circle class="" cx="298" cy="31" r="1.1" fill="#22d3ee" style="animation-duration:3.4s;animation-delay:-3.9s"/>
+<circle class="" cx="86" cy="232" r="0.9" fill="#eef2ff" style="animation-duration:4.6s;animation-delay:-2.0s"/>
+<circle class="" cx="267" cy="181" r="0.7" fill="#22d3ee" style="animation-duration:4.8s;animation-delay:-3.6s"/>
+<circle class="" cx="768" cy="115" r="1.1" fill="#eef2ff" style="animation-duration:3.0s;animation-delay:-3.6s"/>
+<circle class="" cx="564" cy="20" r="1.4" fill="#22d3ee" style="animation-duration:5.7s;animation-delay:-3.8s"/>
+<circle class="" cx="499" cy="231" r="0.7" fill="#22d3ee" style="animation-duration:2.8s;animation-delay:-0.2s"/>
+<circle class="" cx="558" cy="271" r="1.4" fill="#eef2ff" style="animation-duration:4.5s;animation-delay:-3.1s"/>
+<circle class="" cx="549" cy="195" r="1.4" fill="#a78bfa" style="animation-duration:2.5s;animation-delay:-4.0s"/>
+<circle class="" cx="655" cy="146" r="0.7" fill="#eef2ff" style="animation-duration:5.1s;animation-delay:-2.4s"/>
+<circle class="" cx="707" cy="240" r="0.9" fill="#22d3ee" style="animation-duration:3.3s;animation-delay:-3.2s"/>
+<circle class="" cx="406" cy="240" r="0.7" fill="#eef2ff" style="animation-duration:5.7s;animation-delay:-1.4s"/>
+<circle class="" cx="48" cy="181" r="0.9" fill="#eef2ff" style="animation-duration:4.6s;animation-delay:-1.7s"/>
+<circle class="" cx="571" cy="198" r="0.9" fill="#eef2ff" style="animation-duration:4.2s;animation-delay:-2.4s"/>
+<circle class="" cx="848" cy="35" r="0.9" fill="#eef2ff" style="animation-duration:3.5s;animation-delay:-2.6s"/>
+<circle class="" cx="409" cy="136" r="0.7" fill="#22d3ee" style="animation-duration:3.6s;animation-delay:-0.4s"/>
+<circle class="" cx="417" cy="87" r="0.7" fill="#eef2ff" style="animation-duration:6.0s;animation-delay:-1.9s"/>
+<circle class="" cx="800" cy="263" r="0.7" fill="#eef2ff" style="animation-duration:3.0s;animation-delay:-2.6s"/>
+<circle class="" cx="831" cy="44" r="1.1" fill="#eef2ff" style="animation-duration:5.0s;animation-delay:-1.2s"/>
+<circle class="" cx="784" cy="141" r="0.7" fill="#22d3ee" style="animation-duration:2.5s;animation-delay:-2.5s"/>
+<circle class="" cx="397" cy="91" r="0.9" fill="#eef2ff" style="animation-duration:3.7s;animation-delay:-1.6s"/>
+<circle class="" cx="734" cy="8" r="1.1" fill="#eef2ff" style="animation-duration:2.9s;animation-delay:-4.6s"/>
+<circle class="" cx="624" cy="255" r="1.1" fill="#a78bfa" style="animation-duration:3.8s;animation-delay:-2.0s"/>
+<rect x="56" y="52" width="26" height="1.5" fill="#22d3ee"/>
+<text x="92" y="57" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11" letter-spacing="3" fill="#22d3ee">NE YAPIYORUM</text>
+<text x="56" y="112" font-family="Georgia, 'Times New Roman', serif" font-size="36" font-style="italic" fill="#eef2ff">Bilgisayarı herkes için</text>
+<text x="56" y="156" font-family="Georgia, 'Times New Roman', serif" font-size="36" font-style="italic" fill="#eef2ff">daha <tspan fill="url(#hl)">kullanışlı</tspan> hale</text>
+<text x="56" y="200" font-family="Georgia, 'Times New Roman', serif" font-size="36" font-style="italic" fill="url(#hl)">getiren araçlar.</text>
+<text x="56" y="238" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="13.5" fill="#8b97b5">Kurulumu kolay, internete bağımlı olmayan, açık kaynak programlar.</text>
+<text x="56" y="258" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="12" font-style="italic" fill="#8b97b5" fill-opacity=".7">Small, honest tools that just work.</text>
+<circle cx="690" cy="148" r="118" fill="none" stroke="#1e2a44"/>
+<circle cx="690" cy="148" r="82" fill="none" stroke="#a78bfa" stroke-opacity=".45" stroke-dasharray="3 8"/>
+<circle cx="690" cy="148" r="34" fill="#070b16" stroke="#22d3ee" stroke-opacity=".7"/>
+<text x="690" y="156" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-style="italic" fill="url(#hl)">U</text>
+<g>
+<rect x="499" y="73" width="82" height="26" rx="13" fill="#070b16" stroke="#1e2a44"/>
+<circle cx="512" cy="86" r="3" fill="#22d3ee"/>
+<text x="521" y="90.5" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#eef2ff">Windows</text></g><g>
+<rect x="769" y="65" width="82" height="26" rx="13" fill="#070b16" stroke="#1e2a44"/>
+<circle cx="782" cy="78" r="3" fill="#22d3ee"/>
+<text x="791" y="82.5" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#eef2ff">Android</text></g><g>
+<rect x="814" y="175" width="52" height="26" rx="13" fill="#070b16" stroke="#1e2a44"/>
+<circle cx="827" cy="188" r="3" fill="#22d3ee"/>
+<text x="836" y="192.5" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#eef2ff">Ses</text></g><g>
+<rect x="540" y="213" width="60" height="26" rx="13" fill="#070b16" stroke="#1e2a44"/>
+<circle cx="553" cy="226" r="3" fill="#22d3ee"/>
+<text x="562" y="230.5" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#eef2ff">Okul</text></g><g>
+<rect x="624" y="247" width="111" height="26" rx="13" fill="#070b16" stroke="#1e2a44"/>
+<circle cx="637" cy="260" r="3" fill="#22d3ee"/>
+<text x="646" y="264.5" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#eef2ff">Açık kaynak</text></g>
+</g>
+<rect x=".5" y=".5" width="879" height="289" rx="18" fill="none" stroke="#1e2a44"/>
+<rect x="40" y="288.5" width="800" height="1.5" fill="url(#edgea)"/>
+
+</svg>
