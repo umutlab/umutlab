@@ -5,18 +5,9 @@
 İşletmelere hızlı açılan, Google'da bulunan ve tekrar eden işleri kendi yapan web siteleri kuruyorum:
 kurumsal site, e-ticaret, online randevu, WhatsApp ve e-Fatura bağlantılı iş otomasyonu.
 
-**[leronsha.web.app](https://leronsha.web.app/)** adresinden teklif alabilirsin.
+<a href="https://leronsha.web.app/"><img src="assets/leronsha-kaydirma.svg" width="100%" alt="leronsha.web.app sayfası aşağı kaydırılıyor: hizmetler, otomasyon akışları, dört adımlı çalışma süreci, hız ölçümleri ve fiyat teklifi bölümü."></a>
 
-<table>
-<tr>
-<td width="50%"><a href="https://ankaboyasizgocukduzeltme.com/"><img src="assets/is-anka.jpg" alt="Anka Boyasız Göçük Düzeltme sitesinin ana sayfası"></a></td>
-<td width="50%"><a href="https://umtoptimizer.vercel.app/"><img src="assets/is-umtoptimizer.jpg" alt="UMToptimizer tanıtım sitesinin giriş ekranı"></a></td>
-</tr>
-<tr>
-<td><b>Anka Boyasız Göçük Düzeltme</b><br>Ankara'daki bir atölye için kurumsal site. Müşteri hasarını WhatsApp'tan tek dokunuşla gönderiyor.</td>
-<td><b>UMToptimizer tanıtım sitesi</b><br>Açık kaynak uygulamamın sitesi. Neyi değiştirdiğini riskleriyle birlikte anlatıyor.</td>
-</tr>
-</table>
+Sitenin tamamı ve teklif için: **[leronsha.web.app](https://leronsha.web.app/)**
 
 ## Açık kaynak programlarım
 
