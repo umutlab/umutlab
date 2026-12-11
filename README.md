@@ -25,6 +25,11 @@ Hepsi ücretsiz.
 <td><a href="https://github.com/umutlab/ses-degistirici/releases/latest">İndir</a></td>
 </tr>
 <tr>
+<td align="center"><img src="assets/umtclicker.svg" width="44" alt=""></td>
+<td><b><a href="https://github.com/umutlab/UMTClicker">UMTClicker</a></b><br>Hafif bir otomatik tıklayıcı: saniyede 300 tıklamaya kadar, kısayolla başlar. Yeni sürüm çıkınca haber verir.</td>
+<td><a href="https://github.com/umutlab/UMTClicker/releases/latest">İndir</a></td>
+</tr>
+<tr>
 <td align="center"><img src="assets/toren-yonetim.svg" width="44" alt=""></td>
 <td><b><a href="https://github.com/umutlab/toren-yonetim">Tören Yönetim</a></b><br>Okul törenini tek laptoptan yönetir: projeksiyon, ses ve telefondan kumanda. İnternet gerekmez.</td>
 <td><a href="https://github.com/umutlab/toren-yonetim">Kaynak kod</a></td>
