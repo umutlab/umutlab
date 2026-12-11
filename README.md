@@ -1,4 +1,4 @@
-<img src="assets/masaustu.svg" alt="Bir Windows masaüstü: tarayıcıda leronsha.web.app açık; önünde UMToptimizer geçici dosyaları temizliyor, Ses Değiştirici Kız Sesi modunda çalışıyor, Tören Yönetim 10 Kasım slaytını gösteriyor. Solda: Umut, Leronsha Yazılım'ın kurucusu." width="100%">
+<img src="assets/masaustu.svg" alt="Bir Windows masaüstü: tarayıcıda leronsha.web.app açık; önünde UMToptimizer geçici dosyaları temizliyor, Ses Değiştirici Kız Sesi modunda çalışıyor, UMTClicker saniyede 18,9 tıklıyor, Tören Yönetim 10 Kasım slaytını gösteriyor. Solda: Umut, Leronsha Yazılım'ın kurucusu." width="100%">
 
 ## Leronsha Yazılım
 
