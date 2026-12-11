@@ -1,49 +1,34 @@
-<img src="assets/masaustu.svg" alt="Bir Windows masaüstü: tarayıcıda leronsha.web.app açık; önünde UMToptimizer geçici dosyaları temizliyor, Ses Değiştirici Kız Sesi modunda çalışıyor, UMTClicker saniyede 18,9 tıklıyor, Tören Yönetim 10 Kasım slaytını gösteriyor. Solda: Umut, Leronsha Yazılım'ın kurucusu." width="100%">
+<img src="assets/harita.svg" width="100%" alt="Umut'un projelerinin metro haritası. Leronsha Yazılım'ın kurucusu, Ankara. Web ve otomasyon hattı: Leronsha, Anka sitesi, Tören Yönetim. Windows araçları hattı: UMToptimizer, MenuBar, UMTClicker. Ses hattı: Ses Değiştirici, Söyleyaz.">
 
-## Leronsha Yazılım
+## <img src="assets/hat-web.svg" width="40" alt=""> Web ve otomasyon
 
-İşletmelere hızlı açılan, Google'da bulunan ve tekrar eden işleri kendi yapan web siteleri kuruyorum:
-kurumsal site, e-ticaret, online randevu, WhatsApp ve e-Fatura bağlantılı iş otomasyonu.
+**Leronsha Yazılım** ile işletmelere hızlı açılan, Google'da bulunan ve tekrar eden işleri kendi yapan web siteleri kuruyorum.
 
-<a href="https://leronsha.web.app/"><img src="assets/leronsha-kaydirma.svg" width="100%" alt="leronsha.web.app sayfası aşağı kaydırılıyor: hizmetler, otomasyon akışları, dört adımlı çalışma süreci, hız ölçümleri ve fiyat teklifi bölümü."></a>
+<a href="https://leronsha.web.app/"><img src="assets/leronsha-kaydirma.svg" width="100%" alt="leronsha.web.app sayfası aşağı kaydırılıyor: hizmetler, otomasyon akışları, çalışma süreci, hız ölçümleri ve fiyat teklifi."></a>
 
-Sitenin tamamı ve teklif için: **[leronsha.web.app](https://leronsha.web.app/)**
+| Durak | Ne yapar | |
+|---|---|---|
+| **[Leronsha](https://leronsha.web.app/)** | Kurumsal site, e-ticaret, randevu ve e-Fatura bağlantılı otomasyon | [Teklif al](https://leronsha.web.app/) |
+| **[Anka Boyasız Göçük Düzeltme](https://ankaboyasizgocukduzeltme.com/)** | Ankara'daki bir atölye için kurumsal site | [Siteyi aç](https://ankaboyasizgocukduzeltme.com/) |
+| **[Tören Yönetim](https://github.com/umutlab/toren-yonetim)** | Okul törenini tek laptoptan yönetir: projeksiyon, ses, telefondan kumanda | [İndir](https://github.com/umutlab/toren-yonetim/releases/latest) |
 
-## Açık kaynak programlarım
+## <img src="assets/hat-windows.svg" width="40" alt=""> Windows araçları
 
-Hepsi ücretsiz.
+| Durak | Ne yapar | |
+|---|---|---|
+| **[UMToptimizer](https://github.com/umutlab/umtoptimizer)** | Windows'u ve Android telefonları hızlandırır, her değişiklikten önce yedek alır | [İndir](https://github.com/umutlab/umtoptimizer/releases/latest) |
+| **[Windows MenuBar](https://github.com/umutlab/windows-menubar-v2)** | macOS tarzı üst menü çubuğu. [06eren'in projesinin](https://github.com/06eren/windows-menubar-v2) güvenlik ve hata düzeltmeli forku | [İndir](https://github.com/umutlab/windows-menubar-v2/releases/latest) |
+| **[UMTClicker](https://github.com/umutlab/UMTClicker)** | Rust ve C++ ile yazılmış hafif otomatik tıklayıcı: saniyede 300 tıklamaya kadar, yeni sürüm çıkınca haber verir | [İndir](https://github.com/umutlab/UMTClicker/releases/latest) |
 
-<table>
-<tr>
-<td align="center" width="64"><img src="assets/umtoptimizer.svg" width="44" alt=""></td>
-<td><b><a href="https://github.com/umutlab/umtoptimizer">UMToptimizer</a></b><br>Windows'u ve Android telefonları hızlandırır. Her değişiklikten önce yedek alır, tek tıkla geri döner.</td>
-<td><a href="https://github.com/umutlab/umtoptimizer/releases/latest">İndir</a></td>
-</tr>
-<tr>
-<td align="center"><img src="assets/ses-degistirici.svg" width="44" alt=""></td>
-<td><b><a href="https://github.com/umutlab/ses-degistirici">Ses Değiştirici</a></b><br>Discord'da, oyunda ve kayıtta sesini anında kalınlaştırır, inceltir ya da kız sesine çevirir.</td>
-<td><a href="https://github.com/umutlab/ses-degistirici/releases/latest">İndir</a></td>
-</tr>
-<tr>
-<td align="center"><img src="assets/umtclicker.svg" width="44" alt=""></td>
-<td><b><a href="https://github.com/umutlab/UMTClicker">UMTClicker</a></b><br>Hafif bir otomatik tıklayıcı: saniyede 300 tıklamaya kadar, kısayolla başlar. Yeni sürüm çıkınca haber verir.</td>
-<td><a href="https://github.com/umutlab/UMTClicker/releases/latest">İndir</a></td>
-</tr>
-<tr>
-<td align="center"><img src="assets/toren-yonetim.svg" width="44" alt=""></td>
-<td><b><a href="https://github.com/umutlab/toren-yonetim">Tören Yönetim</a></b><br>Okul törenini tek laptoptan yönetir: projeksiyon, ses ve telefondan kumanda. İnternet gerekmez.</td>
-<td><a href="https://github.com/umutlab/toren-yonetim">Kaynak kod</a></td>
-</tr>
-</table>
+## <img src="assets/hat-ses.svg" width="40" alt=""> Ses
+
+| Durak | Ne yapar | |
+|---|---|---|
+| **[Ses Değiştirici](https://github.com/umutlab/ses-degistirici)** | Discord, oyun ve kayıtta sesi anında kalınlaştırır, inceltir, kız sesine çevirir | [İndir](https://github.com/umutlab/ses-degistirici/releases/latest) |
+| **[Söyleyaz](https://github.com/umutlab/soyleyaz)** | Tuşa basıp konuşursun, yazı imlecin olduğu yere gelir. Tamamen bilgisayarında çalışır | [Kaynak kod](https://github.com/umutlab/soyleyaz) |
 
 ## Hakkımda
 
-Ankara'dayım. Müşteriler için web siteleri ve otomasyonlar kuruyorum; boş zamanımda da herkesin indirip
-hemen kullanabileceği küçük Windows araçları yazıyorum. Çoğunlukla TypeScript, C# ve .NET, Python ile çalışıyorum.
+Ankara'dayım. TypeScript, C#, Rust ve Python ile yazıyorum.
 
-*I run Leronsha, a small studio building websites and business automation in Ankara, and I make free,
-open-source Windows tools.*
-
-## Bağlantılar
-
-[Leronsha](https://leronsha.web.app/) &nbsp;&nbsp; [UMToptimizer sitesi](https://umtoptimizer.vercel.app/) &nbsp;&nbsp; [Tüm depolar](https://github.com/umutlab?tab=repositories)
+*I run Leronsha, a small web and automation studio in Ankara, and I make free, open-source Windows tools.*
